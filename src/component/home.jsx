@@ -17,7 +17,7 @@ export default function Home(){
 
             </div>
             <div className="home-image">
-                <img src="https://plus.unsplash.com/premium_photo-1663040543387-cb7c78c4f012?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTE3fHx0ZWNofGVufDB8fDB8fHww"alt="" />
+                <img src="https://plus.unsplash.com/premium_photo-1663040543387-cb7c78c4f012?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTE3fHx0ZWNofGVufDB8fDB8fHww"alt="img" />
 
             </div>
             

@@ -1,0 +1,27 @@
+#footer{
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #0a1a3a;
+    color: white;
+}
+.footer-container p{
+    color: #cbd5f5;
+}
+.footer-links{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+.footer-links li{
+    cursor: pointer;
+
+}
+.footer-links li:hover{
+    color: #38bdf8;
+}
+.copyright{
+    font-size: 13px;
+    color: #94a3b8;
+}
